@@ -1,8 +1,8 @@
 // Google aur social media ke liye website ki maloomat. Yahan ka text sirf search results aur link previews mein aata hai.
 import { hero, links, allProjects, research } from './src/data/content.js'
 
-// Vercel par asal pata khud mil jata hai. Apna domain lein to Vercel mein SITE_URL naam ka variable rakh dein.
-const host = process.env.SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL || 'ayesha-portfolio-2027.vercel.app'
+// Asal pata deploy ke waqt khud mil jata hai: GitHub Pages par SITE_URL (deploy.yml), Vercel par us ka apna variable.
+const host = process.env.SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL || 'aishamunirweb-art.github.io'
 export const siteUrl = `https://${host.replace(/^https?:\/\//, '').replace(/\/+$/, '')}`
 
 const name = `${hero.firstName} ${hero.lastName}`

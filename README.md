@@ -34,4 +34,4 @@ src/
 
 ## Deploy
 
-Every push to `main` is deployed by Vercel. To use a custom domain, add it in Vercel and set the `SITE_URL` environment variable.
+Every push to `main` runs the lint, the tests and the build, then publishes the site with GitHub Pages (`.github/workflows/deploy.yml`). `vercel.json` is there for deploying the same project on Vercel. With a custom domain, set `SITE_URL` when building.
